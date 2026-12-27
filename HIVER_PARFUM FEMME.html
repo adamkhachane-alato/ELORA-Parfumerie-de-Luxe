@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIVER | PARFUM FEMME</title>
+    <link rel="stylesheet" href="ELORA.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="elora-noir.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="elora-blanc.png" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+    <header>
+        <input type="checkbox" id="menu">
+        <label for="menu" class="menu-icon">☰</label>
+        <div class="side-menu">
+            <h2>CATÉGORIES</h2>
+            <div class="category-group">
+                <input type="checkbox" id="homme">
+                <label for="homme" class="category-label">☀️ Été<span>▾</span></label>
+                <div class="seasons-homme">
+                    <a href="ÉTÉ_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="ÉTÉ_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="femme">
+                <label for="femme" class="category-label">❄️ Hiver<span>▾</span></label>
+                <div class="seasons-femme">
+                    <a href="HIVER_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="HIVER_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="automne">
+                <label for="automne" class="category-label">🍂 Automne<span>▾</span></label>
+                <div class="seasons-automne">
+                    <a href="AUTOMNE _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="AUTOMNE _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="printemps">
+                <label for="printemps" class="category-label">🌸 Printemps<span>▾</span></label>
+                <div class="seasons-printemps">
+                    <a href="PRINTEMPS _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="PRINTEMPS _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="side-menu-footer">
+                <a href="ELORA.html#contact">Contact & À propos</a>
+            </div>
+        </div>
+        <div class="logo-container">
+            <a href="ELORA.html">
+                <img src="https://user57011.na.imgto.link/public/20261116/2511dfd61d750d222e7cd095-lora-perfumerie-luxury-logo-1.avif" alt="Élora Logo">
+            </a>
+        </div>
+        <div class="search-container">
+            <input id="search_bar" type="text" placeholder="Rechercher un parfum, une marque...">
+            <button class="search-btn">🔍</button>
+        </div>
+        <div class="header-actions">
+            <a class="cart-icon" title="Panier">🛒 <span class="badge">0</span></a>
+        </div>
+    </header>
+    <div id="cart-overlay" class="cart-overlay hidden">
+        <aside class="cart-drawer">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button id="close-cart-btn" type="button">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <p>Votre panier est vide.</p>
+            </div>
+            <div class="cart-footer">
+                <p>Total : <strong><span id="cart-total">0</span> €</strong></p>
+                <a class="checkout-btn">Commander</a>
+            </div>
+        </aside>
+    </div>
+    <main>
+        <section id="catalog" class="catalog-section">
+            <h2 class="section-title">Nos Fragrances Phares</h2>
+            <p class="section-subtitle">Sélectionnez par genre et par saison</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/0d/2b/70/0d2b70d7e936487ccb0bcac1d7141fcc.jpg" alt="Parfum KAYALI">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora KAYALI</h3>
+                        <p class="notes">Notes: Sweet, Addictive, Warm</p>
+                        <span class="price">150,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://imgs.search.brave.com/mJiZZQx0aaWa5gYpoeqsGfJo_Wfz7RHqIvizPrPlI_0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9iZWF1/dHlob3VzZS5jb20v/Y2RuL3Nob3AvZmls/ZXMvMDdfNzZjNjU2/ZTgtMWJkMi00Njdk/LWEwMGEtNTc0NDQz/NzQ4YzFjLmpwZz92/PTE3MDI3MTQ4NDgm/d2lkdGg9MjAwMA" alt="Parfum La Vie Est Belle">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora La Vie Est Belle</h3>
+                        <p class="notes">Notes: Bright, Iris & Warm, Vanilla</p>
+                        <span class="price">166,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/11/a6/ea/11a6ea952f3a8b8cfb8d97009840ca07.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Libre ysl</h3>
+                        <p class="notes">Notes: A FLORAL FRAGRANCE WITH LAVENDER, ORANGE BLOSSOM, MUSK ACCORD & VANILLA</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/80/d0/88/80d088af5550a92cf9532f2cdaf7b6aa.jpg" alt="Parfum Hiver">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Hypnotic poison</h3>
+                        <p class="notes">Notes: Ambery and Vanilla Notes</p>
+                        <span class="price">155,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/de/18/02/de18022b5fb97d171aaf43e9fb7dd4e5.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Si Georgio Armani</h3>
+                        <p class="notes">Notes: Blackcurrant Nectar, Rose de Mai, White Musk, Freesia</p>
+                        <span class="price">105,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/f9/12/26/f912266142720b05dbf64293b2a6b66e.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Burberry Goddess</h3>
+                        <p class="notes">Notes: Vanille, aber wie du sie noch nie gerochen hast</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/fe/17/49/fe17497768ab9c806be21b0883095256.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>ÉLORA Scandale</h3>
+                        <p class="notes">Notes: AMBRE Floral, JASMIN, CARAMEL SALE, VANILLE</p>
+                        <span class="price">84,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/fa/cc/e8/facce8c81ee583a1855dcee61aafddf8.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Baccara rouge 540</h3>
+                        <p class="notes">Notes: Floral, amber and woody</p>
+                        <span class="price">395,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-us-Library/default/dwfe2c601b/landing-pages/black-opium-range-lp/alt4%20(1).webp?sw=585&sh=585&sm=cut&sfrm=jpg&q=85" alt="Parfum KAYALI">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora YSL Black Opium Eau de Parfum</h3>
+                        <p class="notes">Notes: Black Coffee, White Flowers, Pear, Pink Pepper, Vanilla, Cedar, Patchouli</p>
+                        <span class="price">150,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://wellingtonfragrance.com/cdn/shop/files/ParfumDeMarly.jpg?v=1767885395" alt="Parfum La Vie Est Belle">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Parfums de Marly Delina Exclusif</h3>
+                        <p class="notes">Notes: Lychee, Pear, Bergamot, Turkish Rose, Agarwood (Oud), Incense, Vanilla, Amber</p>
+                        <span class="price">166,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://perfumehouse.ae/cdn/shop/files/guerlain-vanille-planifolia-extrait-21-parfum.avif?v=1790661888&width=1200" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Guerlain Mon Guerlain Eau de Parfum Intense</h3>
+                        <p class="notes">Notes: French Lavender, Mandarin Orange, Bergamot, Tahitian Vanilla, Iris, Patchouli, Sandalwood</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV6UgMEv78A0KAKgfba6hIW1PHWOy3aM6gOrjvVbz4_dTolSIg" alt="Parfum Hiver">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Tom Ford Black Orchid Eau de Parfum</h3>
+                        <p class="notes">Notes: Black Truffle, Ylang-Ylang, Blackcurrant, Black Orchid, Dark Chocolate, Incense, Patchouli, Vanilla</p>
+                        <span class="price">155,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://befrsh.com/cdn/shop/files/carolina-herrera-good-girl-supreme_800x800_d6463192-f8b7-43a1-b98e-842f59750a5d.png?v=1779800378" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Carolina Herrera Good Girl Suprême</h3>
+                        <p class="notes">Notes: Forest Fruits, Egyptian Jasmine, Tuberose, Tonka Bean, Vetiver</p>
+                        <span class="price">105,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://m.bykilian.com/media/images/products/833x968/kl_sku_N36E01_833x968_0.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Kilian Angels' Share</h3>
+                        <p class="notes">Notes: Cognac, Cinnamon, Tonka Bean, Oak, Praline, Vanilla, Sandalwood</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/L/LANCO/P2095023/10279-media_5.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Lancôme La Nuit Trésor Eau de Parfum</h3>
+                        <p class="notes">Notes: Pear, Tangerine, Bergamot, Vanilla Orchid, Black Rose, Praline, Caramel, Incense</p>
+                        <span class="price">84,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/0cd60bb9-2c75-403f-b4b2-53e643da1ba9/cd7aa534-9ea7-449b-8c5f-7290c369e400.png" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Dior Hypnotic Poison Eau de Parfum</h3>
+                        <p class="notes">Notes: Licorice, Almond, Jasmine Sambac, Orange Blossom, Vanilla, Tonka Bean</p>
+                        <span class="price">395,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>ÉLORA PARFUMERIE</h3>
+                <p>Votre destination de luxe pour des fragrances d'exception.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <a href="ELORA.html">Accueil</a>
+                <a href="#catalog">Collection</a>
+                <a href="ELORA.html#contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contactez-nous</h4>
+                <p>📧 adam.khachane2008@gmail.com</p>
+                <p>📞 +212 712457554</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Élora Parfumerie —  Product By: Adam-Med Yassine-Youssef-Ali.</p>
+        </div>
+    </footer>
+    <button id="theme">🌙</button>
+    <div id="toast" class="toast hidden"></div>
+    <script src="ELORA.js"></script>
+</body>
+</html>

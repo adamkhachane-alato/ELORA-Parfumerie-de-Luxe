@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRINTEMPS | PARFUM HOMME</title>
+    <link rel="stylesheet" href="ELORA.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="elora-noir.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="elora-blanc.png" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+    <header>
+        <input type="checkbox" id="menu">
+        <label for="menu" class="menu-icon">☰</label>
+        <div class="side-menu">
+            <h2>CATÉGORIES</h2>
+            <div class="category-group">
+                <input type="checkbox" id="homme">
+                <label for="homme" class="category-label">☀️ Été<span>▾</span></label>
+                <div class="seasons-homme">
+                    <a href="ÉTÉ_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="ÉTÉ_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="femme">
+                <label for="femme" class="category-label">❄️ Hiver<span>▾</span></label>
+                <div class="seasons-femme">
+                    <a href="HIVER_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="HIVER_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="automne">
+                <label for="automne" class="category-label">🍂 Automne<span>▾</span></label>
+                <div class="seasons-automne">
+                    <a href="AUTOMNE _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="AUTOMNE _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="printemps">
+                <label for="printemps" class="category-label">🌸 Printemps<span>▾</span></label>
+                <div class="seasons-printemps">
+                    <a href="PRINTEMPS _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="PRINTEMPS _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="side-menu-footer">
+                <a href="ELORA.html#contact">Contact & À propos</a>
+            </div>
+        </div>
+        <div class="logo-container">
+            <a href="ELORA.html">
+                <img src="https://user57011.na.imgto.link/public/20261116/2511dfd61d750d222e7cd095-lora-perfumerie-luxury-logo-1.avif" alt="Élora Logo">
+            </a>
+        </div>
+        <div class="search-container">
+            <input id="search_bar" type="text" placeholder="Rechercher un parfum, une marque...">
+            <button class="search-btn">🔍</button>
+        </div>
+        <div class="header-actions">
+            <a class="cart-icon" title="Panier">🛒 <span class="badge">0</span></a>
+        </div>
+    </header>
+    <div id="cart-overlay" class="cart-overlay hidden">
+        <aside class="cart-drawer">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button id="close-cart-btn" type="button">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <p>Votre panier est vide.</p>
+            </div>
+            <div class="cart-footer">
+                <p>Total : <strong><span id="cart-total">0</span> €</strong></p>
+                <a class="checkout-btn">Commander</a>
+            </div>
+        </aside>
+    </div>
+    <main>
+        <section id="catalog" class="catalog-section">
+            <h2 class="section-title">Nos Fragrances Phares</h2>
+            <p class="section-subtitle">Sélectionnez par genre et par saison</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://i8.amplience.net/i/liberty/000569814-R172901006-3?$medium$&qlt=90&fmt=auto&strip=true" alt="Élora Creed Green Irish Tweed">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Creed Green Irish Tweed</h3>
+                        <p class="notes">Notes: Lemon Verbena, Iris, Violet Leaf, Ambergris, Sandalwood</p>
+                        <span class="price">150,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://cdn.notinoimg.com/detail_main_lq/parfums-de-marly/3700578523006_03/percival___190306.jpg" alt="Élora Parfums de Marly Percival">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Parfums de Marly Percival</h3>
+                        <p class="notes">Notes: Lavender, Mandarin Orange, Bergamot, Geranium, Jasmine, Balsam Fir, Ambroxan</p>
+                        <span class="price">166,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.eclair-parfumeries.com/55245-large_default/myslf-eau-de-toilette-intense.jpg" alt="Élora YSL MYSLF Eau de Parfum">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora YSL MYSLF Eau de Parfum</h3>
+                        <p class="notes">Notes: Calabrian Bergamot, Green Bergamot, Tunisian Orange Blossom, Ambrofix, Patchouli</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dwff59381f/Y0996157/Y0996157_C099600157_E02_RHC.jpg?sw=800" alt="Élora Dior Homme Cologne">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Dior Homme Cologne</h3>
+                        <p class="notes">Notes: Calabrian Bergamot, Grapefruit Blossom, White Musk</p>
+                        <span class="price">155,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://kaneen.com/media/catalog/product//A/l/Allure-Homme-Edition-Blanche-Perfume-By-Chanel-EDP-For-Men-50-ml-3-39bbca3c.webp" alt="Élora Chanel Allure Homme Édition Blanche">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Allure Homme Édition Blanche</h3>
+                        <p class="notes">Notes: Lemon, Bergamot, Madagascar Vanilla, Sandalwood, Haitian Vetiver</p>
+                        <span class="price">105,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://lcluxcosmetic.com.au/cdn/shop/files/prada-013250pa-2_2x_4a2c6090-783f-4b4d-81bc-28a632ae0832.webp?v=1779326973&width=976" alt="Élora Prada L'Homme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Prada L'Homme</h3>
+                        <p class="notes">Notes: Neroli, Black Pepper, Cardamom, Iris, Amber, Violet, Cedar, Patchouli</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://parfumcentral.com/cdn/shop/files/maison-francis-kurkdjian-mfk-gentle-fluidity-silver_s3_sq_ae444b98-d76f-4edf-ad78-c6f381dc55ac.jpg?v=1776562528&width=1946" alt="Élora MFK Gentle Fluidity Silver">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Gentle Fluidity Silver</h3>
+                        <p class="notes">Notes: Juniper Berries, Nutmeg, Coriander, Musk, Amberwood, Vanilla</p>
+                        <span class="price">84,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRzusVUxUCBbgHjZ_FmNsFyYfSM3FoPcGKPAedk2kJhT1zSV9k" alt="Élora Tom Ford Neroli Portofino">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Tom Ford Neroli Portofino</h3>
+                        <p class="notes">Notes: Bergamot, Mandarin Orange, Lemon, Lavender, Tunisian Neroli, Orange Blossom, Amber</p>
+                        <span class="price">395,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.valentino-beauty.us/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-valentino-us-Library/default/dw48fc7b53/images/pdp/MPL02141/vlt_frag_bir-green_launch-24_dmi_uomo_bergamot_logo_ingredients_1x1_inter-en.webp?sw=760&sh=760&sm=cut&sfrm=jpg&q=70" alt="Élora Valentino Born in Roma Green Stravaganza">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Valentino Green Stravaganza</h3>
+                        <p class="notes">Notes: Calabrian Bergamot, Coffee, Haitian Vetiver</p>
+                        <span class="price">150,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://cdn.shopify.com/s/files/1/0980/2740/products/re-1-600x600.jpg?v=1670462157" alt="Élora Amouage Reflection Man">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Amouage Reflection Man</h3>
+                        <p class="notes">Notes: Rosemary, Red Pepper Berries, Bitter Orange Leaves, Neroli, Orris, Jasmine, Sandalwood, Cedar</p>
+                        <span class="price">166,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://assets.hermes.com/is/image/hermesproduct/101561V0_front_wm_110?$product_default_bg$" alt="Élora Hermès H24 Eau de Parfum">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Hermès H24 Eau de Parfum</h3>
+                        <p class="notes">Notes: Clary Sage, Narcissus, Rosewood, Sclarene, Oakmoss</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.myperfumeshop.qa/cdn/shop/files/lvb.jpg?v=1743615961&width=2000" alt="Élora Louis Vuitton Météore">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Louis Vuitton Météore</h3>
+                        <p class="notes">Notes: Mandarin Orange, Sicilian Orange, Calabrian Bergamot, Pink Pepper, Tunisian Neroli, Java Vetiver</p>
+                        <span class="price">155,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.acquadiparma.com/dw/image/v2/BDPB_PRD/on/demandware.static/-/Sites-adp-master-catalog/default/dw858198da/images/hi-res-1/ADPADP082806-100ML.7.H1.jpg?sw=780&q=85" alt="Élora Acqua di Parma Colonia Essenza">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Colonia Essenza</h3>
+                        <p class="notes">Notes: Grapefruit, Mandarin Orange, Petitgrain, Neroli, Rosemary, Jasmine, White Musk, Vetiver</p>
+                        <span class="price">105,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://img.zid.store/img/w=750,q=90,f=auto/https://media.zid.store/24964cae-09cb-4345-a5d3-8c81170f63a9/8ccee404-153c-4cb0-9b45-ffd69b1d1c4b.webp" alt="Élora Giorgio Armani Acqua di Giò Parfum">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Acqua di Giò Parfum</h3>
+                        <p class="notes">Notes: Marine Notes, Bergamot, Rosemary, Clary Sage, Geranium, Incense, Patchouli</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://hrd-live.cdn.scayle.cloud/images/ace5ae152dea769d515d5f0cdca03e80.jpg?brightness=1&width=922&height=1230&quality=75&bg=ffffff" alt="Élora Montblanc Explorer">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Montblanc Explorer</h3>
+                        <p class="notes">Notes: Bergamot, Pink Pepper, Clary Sage, Haitian Vetiver, Leather, Ambroxan, Patchouli</p>
+                        <span class="price">84,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVi4mNWuDj2J0xwKyW4Z3wUfZOz1JqDAs2S4zyUBesbqKPLFZXY6a5rooWLNc" alt="Élora Xerjoff XJ 1861 Naxos">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Xerjoff 1861 Naxos</h3>
+                        <p class="notes">Notes: Lavender, Bergamot, Lemon, Honey, Cinnamon, Cashmeran, Jasmine Sambac, Tobacco Leaf, Vanilla</p>
+                        <span class="price">395,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>ÉLORA PARFUMERIE</h3>
+                <p>Votre destination de luxe pour des fragrances d'exception.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <a href="ELORA.html">Accueil</a>
+                <a href="#catalog">Collection</a>
+                <a href="ELORA.html#contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contactez-nous</h4>
+                <p>📧 adam.khachane2008@gmail.com</p>
+                <p>📞 +212 712457554</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Élora Parfumerie —  Product By: Adam-Med Yassine-Youssef-Ali.</p>
+        </div>
+    </footer>
+    <button id="theme">🌙</button>
+    <div id="toast" class="toast hidden"></div>
+    <script src="ELORA.js"></script>
+</body>
+</html>

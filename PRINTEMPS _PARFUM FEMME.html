@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRINTEMPS | PARFUM FEMME</title>
+    <link rel="stylesheet" href="ELORA.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="elora-noir.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="elora-blanc.png" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+    <header>
+        <input type="checkbox" id="menu">
+        <label for="menu" class="menu-icon">☰</label>
+        <div class="side-menu">
+            <h2>CATÉGORIES</h2>
+            <div class="category-group">
+                <input type="checkbox" id="homme">
+                <label for="homme" class="category-label">☀️ Été<span>▾</span></label>
+                <div class="seasons-homme">
+                    <a href="ÉTÉ_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="ÉTÉ_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="femme">
+                <label for="femme" class="category-label">❄️ Hiver<span>▾</span></label>
+                <div class="seasons-femme">
+                    <a href="HIVER_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="HIVER_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="automne">
+                <label for="automne" class="category-label">🍂 Automne<span>▾</span></label>
+                <div class="seasons-automne">
+                    <a href="AUTOMNE _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="AUTOMNE _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="printemps">
+                <label for="printemps" class="category-label">🌸 Printemps<span>▾</span></label>
+                <div class="seasons-printemps">
+                    <a href="PRINTEMPS _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="PRINTEMPS _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="side-menu-footer">
+                <a href="ELORA.html#contact">Contact & À propos</a>
+            </div>
+        </div>
+        <div class="logo-container">
+            <a href="ELORA.html">
+                <img src="https://user57011.na.imgto.link/public/20261116/2511dfd61d750d222e7cd095-lora-perfumerie-luxury-logo-1.avif" alt="Élora Logo">
+            </a>
+        </div>
+        <div class="search-container">
+            <input id="search_bar" type="text" placeholder="Rechercher un parfum, une marque...">
+            <button class="search-btn">🔍</button>
+        </div>
+        <div class="header-actions">
+            <a class="cart-icon" title="Panier">🛒 <span class="badge">0</span></a>
+        </div>
+    </header>
+    <div id="cart-overlay" class="cart-overlay hidden">
+        <aside class="cart-drawer">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button id="close-cart-btn" type="button">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <p>Votre panier est vide.</p>
+            </div>
+            <div class="cart-footer">
+                <p>Total : <strong><span id="cart-total">0</span> €</strong></p>
+                <a class="checkout-btn">Commander</a>
+            </div>
+        </aside>
+    </div>
+    <main>
+        <section id="catalog" class="catalog-section">
+            <h2 class="section-title">Nos Fragrances Phares</h2>
+            <p class="section-subtitle">Sélectionnez par genre et par saison</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.libertineparfumerie.com.au/cdn/shop/files/libertine-parfumerie-parfums-de-marly-delina-box-75ml.webp?v=1786061671&width=1500" alt="Élora Parfums de Marly Delina">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Parfums de Marly Delina</h3>
+                        <p class="notes">Notes: Lychee, Rhubarb, Bergamot, Turkish Rose, Peony, Vanilla, Cashmeran, White Musk</p>
+                        <span class="price">150,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dwa029ee55/Y0000393/Y0000393_E000001556_E02_RHC.jpg?sw=800" alt="Élora Miss Dior Eau de Parfum">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Miss Dior Eau de Parfum</h3>
+                        <p class="notes">Notes: Iris, Peony, Lily-of-the-Valley, Centifolia Rose, Apricot, Peach, Vanilla, Sandalwood</p>
+                        <span class="price">166,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/bfaa3454-0e90-4f91-91c7-be4cb1752ac8/4b693e99-e81b-4427-aa6b-f31c70695d81.webp" alt="Élora Chanel Chance Eau Fraîche">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Chanel Chance Eau Fraîche</h3>
+                        <p class="notes">Notes: Lemon, Cedar, Citron, Water Hyacinth, Pink Pepper, Jasmine, Teak Wood, White Musk</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/G/GUCCI/P10017794/61246-media_2.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit" alt="Élora Gucci Flora Gorgeous Gardenia">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Gucci Flora Gorgeous Gardenia</h3>
+                        <p class="notes">Notes: Pear Blossom, Red Berries, Italian Mandarin, White Gardenia, Jasmine, Brown Sugar, Patchouli</p>
+                        <span class="price">155,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.jomalone.com/media/export/cms/campaigns/fy26_english_pear/landing_page/desktop/EPSP_Gallery_3_Desktop.jpg" alt="Élora Jo Malone English Pear & Freesia">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora English Pear & Freesia</h3>
+                        <p class="notes">Notes: King William Pear, Melon, White Freesia, Rose, Musk, Patchouli, Rhubarb, Amber</p>
+                        <span class="price">105,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-us-Library/default/dw5efa2039/landing-pages/mon-paris-lp/section5-visual-mob.webp?sw=480&sh=713&sm=cut&sfrm=jpg&q=85" alt="Élora YSL Mon Paris Eau de Parfum">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora YSL Mon Paris Eau de Parfum</h3>
+                        <p class="notes">Notes: Strawberry, Raspberry, Pear, Bergamot, Peony, Datura, Jasmine Sambac, White Musk, Patchouli</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.sephora.com/productimages/sku/s1317627-av-16-zoom.jpg?imwidth=315" alt="Élora Marc Jacobs Daisy Eau So Fresh">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Daisy Eau So Fresh</h3>
+                        <p class="notes">Notes: Raspberry, Grapefruit, Pear, Violet, Wild Rose, Apple Blossom, Musk, Cedar</p>
+                        <span class="price">84,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.sephora.com/productimages/sku/s2603306-av-7-zoom.jpg?imwidth=315" alt="Élora Chloé Eau de Parfum">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Chloé Eau de Parfum</h3>
+                        <p class="notes">Notes: Peony, Lychee, Freesia, Rose, Lily-of-the-Valley, Magnolia, Virginia Cedar, Amber</p>
+                        <span class="price">395,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.myperfumeshop.qa/cdn/shop/products/lancome-miracle-edp-for-women-perfume-cologne-122099.jpg?v=1665164504&width=960" alt="Élora Lancôme Miracle">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Lancôme Miracle</h3>
+                        <p class="notes">Notes: Lychee, Freesia, Magnolia, Pepper, Ginger, Mandarin Orange, Jasmine, Musk, Amber</p>
+                        <span class="price">150,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/c5/67/02/c567020615ba9b0218dc1d22f8e875b4.jpg" alt="Élora Viktor & Rolf Flowerbomb">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Viktor & Rolf Flowerbomb</h3>
+                        <p class="notes">Notes: Tea, Bergamot, Osmanthus, Orchid, Jasmine, Rose, Freesia, Patchouli, Musk, Vanilla</p>
+                        <span class="price">166,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://fragrancehouse.co.uk/wp-content/uploads/2023/09/Narciso-Rodriguez-All-of-Me-Eau-de-Parfum-Intense-Key-Fragrance-Notes.jpg" alt="Élora Narciso Rodriguez For Her EDP">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Narciso Rodriguez For Her</h3>
+                        <p class="notes">Notes: Rose, Peach, Musk, Amber, Sandalwood, Patchouli</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.guerlain.com/dw/image/v2/BDCZ_PRD/on/demandware.static/-/Library-Sites-Guerlain_SharedLibrary/default/dwa8195f4d/02-Menu/Festivals/4-5_G-Com_1080x1350_A3_NOEL26-110.jpg?sw=850" alt="Élora Mon Guerlain Bloom of Rose">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Mon Guerlain Bloom of Rose</h3>
+                        <p class="notes">Notes: Citrus, Lavender, Bulgarian Rose, Neroli, Jasmine Sambac, Tahitian Vanilla, Sandalwood</p>
+                        <span class="price">155,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://diptyqueparis.com/cdn/shop/files/Do_Son_-_EDP_-_4080x2295_94ac4afa-9335-4403-9d20-6f6135bbb5c8.jpg?v=1789391658&width=1920" alt="Élora Diptyque Do Son Eau de Parfum">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Diptyque Do Son</h3>
+                        <p class="notes">Notes: African Orange Flower, Iris, Rose, Tuberose, Pink Pepper, Benzoin, Musk</p>
+                        <span class="price">105,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://www.valentino-beauty.com/on/demandware.static/-/Sites-valentino-master-catalog/default/dw27906075/images/pdp/3614273693141/vlt_frag_bir-yellow_newimagery-23_dmi_donna_allnotes_logo_ingredients_1x1_inter-en.jpg" alt="Élora Valentino Donna Born in Roma Yellow Dream">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Valentino Yellow Dream</h3>
+                        <p class="notes">Notes: Italian Lemon, Turkish Rose, White Musk</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/b0/fd/db/b0fddbe61b38b6d34bae3490d8b29910.jpg" alt="Élora Byredo Blanche">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Byredo Blanche</h3>
+                        <p class="notes">Notes: Aldehydes, Rose, Pink Pepper, Peony, Violet, African Orange Flower, Musk, Sandalwood</p>
+                        <span class="price">84,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://thecandyperfumeboy.com/wp-content/uploads/2018/03/img_2742.jpg" alt="Élora Twilly d'Hermès">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Twilly d'Hermès</h3>
+                        <p class="notes">Notes: Ginger, Bergamot, Bitter Orange, Tuberose, Orange Blossom, Jasmine, Sandalwood, Vanilla</p>
+                        <span class="price">395,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>ÉLORA PARFUMERIE</h3>
+                <p>Votre destination de luxe pour des fragrances d'exception.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <a href="ELORA.html">Accueil</a>
+                <a href="#catalog">Collection</a>
+                <a href="ELORA.html#contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contactez-nous</h4>
+                <p>📧 adam.khachane2008@gmail.com</p>
+                <p>📞 +212 712457554</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Élora Parfumerie —  Product By: Adam-Med Yassine-Youssef-Ali.</p>
+        </div>
+    </footer>
+    <button id="theme">🌙</button>
+    <div id="toast" class="toast hidden"></div>
+    <script src="ELORA.js"></script>
+</body>
+</html>

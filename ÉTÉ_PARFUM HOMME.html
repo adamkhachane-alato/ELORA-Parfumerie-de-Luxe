@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉTÉ | PARFUM HOMME</title>
+    <link rel="stylesheet" href="ELORA.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="elora-noir.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="elora-blanc.png" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+    <header>
+        <input type="checkbox" id="menu">
+        <label for="menu" class="menu-icon">☰</label>
+        <div class="side-menu">
+            <h2>CATÉGORIES</h2>
+            <div class="category-group">
+                <input type="checkbox" id="homme">
+                <label for="homme" class="category-label">☀️ Été<span>▾</span></label>
+                <div class="seasons-homme">
+                    <a href="ÉTÉ_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="ÉTÉ_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="femme">
+                <label for="femme" class="category-label">❄️ Hiver<span>▾</span></label>
+                <div class="seasons-femme">
+                    <a href="HIVER_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="HIVER_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="automne">
+                <label for="automne" class="category-label">🍂 Automne<span>▾</span></label>
+                <div class="seasons-automne">
+                    <a href="AUTOMNE _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="AUTOMNE _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="printemps">
+                <label for="printemps" class="category-label">🌸 Printemps<span>▾</span></label>
+                <div class="seasons-printemps">
+                    <a href="PRINTEMPS _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="PRINTEMPS _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="side-menu-footer">
+                <a href="ELORA.html#contact">Contact & À propos</a>
+            </div>
+        </div>
+        <div class="logo-container">
+            <a href="ELORA.html">
+                <img src="https://user57011.na.imgto.link/public/20261116/2511dfd61d750d222e7cd095-lora-perfumerie-luxury-logo-1.avif" alt="Élora Logo">
+            </a>
+        </div>
+        <div class="search-container">
+            <input id="search_bar" type="text" placeholder="Rechercher un parfum, une marque...">
+            <button class="search-btn">🔍</button>
+        </div>
+        <div class="header-actions">
+            <a class="cart-icon" title="Panier">🛒 <span class="badge">0</span></a>
+        </div>
+    </header>
+    <div id="cart-overlay" class="cart-overlay hidden">
+        <aside class="cart-drawer">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button id="close-cart-btn" type="button">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <p>Votre panier est vide.</p>
+            </div>
+            <div class="cart-footer">
+                <p>Total : <strong><span id="cart-total">0</span> €</strong></p>
+                <a class="checkout-btn">Commander</a>
+            </div>
+        </aside>
+    </div>
+    <main>
+        <section id="catalog" class="catalog-section">
+            <h2 class="section-title">Nos Fragrances Phares</h2>
+            <p class="section-subtitle">Sélectionnez par genre et par saison</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://www.olfastory.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Facqua-di-gio-profondo-mise-en-scene-notes.jpg&w=3840&q=75" alt="Parfum KAYALI">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Giorgio Armani Acqua di Giò Profondo</h3>
+                        <p class="notes">Notes: Marine Notes, Green Mandarin, Bergamot, Rosemary, Lavender, Patchouli, Mineral Musk</p>
+                        <span class="price">150,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/1d/a4/6d/1da46dcb115adabdda5b99c6e9fd3475.jpg" alt="Parfum La Vie Est Belle">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Bleu de Chanel Eau de Parfum</h3>
+                        <p class="notes">Notes: Grapefruit, Lemon, Mint, Pink Pepper, Ginger, Cedar, Sandalwood, Incense</p>
+                        <span class="price">166,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx207jyTiunYffWg6-NanVNc9FEXnCLpcFNGs2QKGd21Uk2ajP1hrUeydyZR0" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Bleu de Chanel Eau de Parfum</h3>
+                        <p class="notes">Notes: Grapefruit, Lemon, Mint, Pink Pepper, Ginger, Cedar, Sandalwood, Incense</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://www.scentbird.com/blog/wp-content/uploads/2026/08/img_p_6_6_3_3_5_66335-thickbox_default-copy.jpg" alt="Parfum Hiver">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Versace Dylan Blue Pour Homme</h3>
+                        <p class="notes">Notes: Calabrian Bergamot, Grapefruit, Water Notes, Fig Leaf, Violet Leaf, Black Pepper, Ambroxan</p>
+                        <span class="price">155,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYD4bL1qioSLT3Svlqq_rJbqc1i-_uUQKV65N-n9J2biYEV-Cn" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Jean Paul Gaultier Le Beau Paradise Garden</h3>
+                        <p class="notes">Notes: Green Notes, Watery Notes, Mint, Ginger, Coconut, Fig, Salt, Tonka Bean, Sandalwood</p>
+                        <span class="price">105,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://www.creedfragrances.co.uk/cdn/shop/files/Aventus_Cologne_100ml_Mobile_2.jpg?v=1788440977&width=375" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Creed Aventus</h3>
+                        <p class="notes">Notes: Pineapple, Bergamot, Blackcurrant, Apple, Birch, Patchouli, Moroccan Jasmine, Oakmoss, Musk</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6gPxokvBlxgzyQdROlG9O0moeIYgDC-9W6EH7PC_5nafcYL6_jAymqckOPW0" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Louis Vuitton Imagination</h3>
+                        <p class="notes">Notes: Citron, Calabrian Bergamot, Sicilian Orange, Tunisian Neroli, Nigerian Ginger, Ceylon Cinnamon, Chinese Black Tea</p>
+                        <span class="price">84,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://www.yslbeautyus.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-ysl-us-Library/default/dwf3e109c7/pdp/images/727YSL/Y-EDP-Bottle.webp?sw=640&sh=840&sm=cut&sfrm=jpg&q=85" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora YSL Y Eau de Parfum</h3>
+                        <p class="notes">Notes: Apple, Ginger, Bergamot, Sage, Juniper Berries, Geranium, Amberwood, Tonka Bean, Cedar</p>
+                        <span class="price">395,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGfdsiM5VkR3-P8Lhg97ZIn1XzrIif26orinO_IYMU0_fWvtRG" alt="Parfum KAYALI">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Parfums de Marly Sedley</h3>
+                        <p class="notes">Notes: Bergamot, Spearmint, Watery Notes, Lavender, Geranium, Sandalwood, Ambroxan</p>
+                        <span class="price">150,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQquqcEhRrCxjU1nxE0aUHaWVF7GiknyJPlKU4oWK8Nm-_Z3XoftJeHFBmNc_Q" alt="Parfum La Vie Est Belle">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Dolce & Gabbana Light Blue Eau Intense</h3>
+                        <p class="notes">Notes: Mandarin Orange, Frozen Grapefruit, Sea Water, Juniper, Musk, Amberwood</p>
+                        <span class="price">166,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://befrsh.com/cdn/shop/files/louis-vuitton-pacific-chill_800x800_406be671-651a-40c3-aaa9-0348c6b53981.png?v=1779800309" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Louis Vuitton Pacific Chill</h3>
+                        <p class="notes">Notes: Citron, Orange, Mint, Lemon, Blackcurrant, Coriander, Apricot, Basil, Fig</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://perfumegyaan.com/cdn/shop/files/Chanel-Allure-Homme-Sport-Eau-Extreme.jpg?v=1788240032&width=1200" alt="Parfum Hiver">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Chanel Allure Homme Sport Eau Extrême</h3>
+                        <p class="notes">Notes: Mandarin Orange, Mint, Cypress, Sage, Black Pepper, Tonka Bean, White Musk, Sandalwood</p>
+                        <span class="price">155,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://cdn.mos.cms.futurecdn.net/cTN6sVPWMEn9noVN9xzRZB.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Terre d'Hermès Eau Givrée</h3>
+                        <p class="notes">Notes: Citron, Juniper Berries, Timut Pepper, Woody Notes, Mineral Notes</p>
+                        <span class="price">105,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE82EUQOtq0p_oMkZ8wve1fM5IaeIZt4HI8zmcsG_N0e84YYYbrxBoAns&s=10" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Creed Virgin Island Water</h3>
+                        <p class="notes">Notes: Coconut, Lime, White Bergamot, Sicilian Mandarin, Ginger, Ylang-Ylang, White Rum, Sugar Cane</p>
+                        <span class="price">185,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://cdn11.bigcommerce.com/s-d75m9rit2s/images/stencil/1280x1280/products/4769/3458442/1__36905.1753228805.jpg?c=1" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Versace Pour Homme</h3>
+                        <p class="notes">Notes: Lemon, Bergamot, Neroli, May Rose, Hyacinth, Cedar, Clary Sage, Tonka Bean, Musk</p>
+                        <span class="price">84,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://media2.bulgari.com/image/upload/f_auto,q_auto/v1768472357/collection/le-gemme/gemme-tygar-extrait/P-26_LeGemme_Tygar_Extrait_Product01_1080x1080_ir9xew.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Bvlgari Le Gemme Tygar</h3>
+                        <p class="notes">Notes: Grapefruit, Ginger, Ambrette, Ambroxan, Musk, Patchouli, Vetiver</p>
+                        <span class="price">395,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>ÉLORA PARFUMERIE</h3>
+                <p>Votre destination de luxe pour des fragrances d'exception.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <a href="ELORA.html">Accueil</a>
+                <a href="#catalog">Collection</a>
+                <a href="ELORA.html#contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contactez-nous</h4>
+                <p>📧 adam.khachane2008@gmail.com</p>
+                <p>📞 +212 712457554</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Élora Parfumerie —  Product By: Adam-Med Yassine-Youssef-Ali.</p>
+        </div>
+    </footer>
+    <button id="theme">🌙</button>
+    <div id="toast" class="toast hidden"></div>
+    <script src="ELORA.js"></script>
+</body>
+</html>

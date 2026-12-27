@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLORA | Parfumerie de Luxe</title>
+    <link rel="stylesheet" href="ELORA.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="elora-noir.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="elora-blanc.png" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+    <header>
+        <input type="checkbox" id="menu">
+        <label for="menu" class="menu-icon">☰</label>
+        <div class="side-menu">
+            <h2>CATÉGORIES</h2>
+            <div class="category-group">
+                <input type="checkbox" id="homme">
+                <label for="homme" class="category-label">☀️ Été<span>▾</span></label>
+                <div class="seasons-homme">
+                    <a href="ÉTÉ_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="ÉTÉ_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="femme">
+                <label for="femme" class="category-label">❄️ Hiver<span>▾</span></label>
+                <div class="seasons-femme">
+                    <a href="HIVER_PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="HIVER_PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="automne">
+                <label for="automne" class="category-label">🍂 Automne<span>▾</span></label>
+                <div class="seasons-automne">
+                    <a href="AUTOMNE _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="AUTOMNE _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="category-group">
+                <input type="checkbox" id="printemps">
+                <label for="printemps" class="category-label">🌸 Printemps<span>▾</span></label>
+                <div class="seasons-printemps">
+                    <a href="PRINTEMPS _PARFUM HOMME.html">PARFUM HOMME</a>
+                    <a href="PRINTEMPS _PARFUM FEMME.html">PARFUM FEMME</a>
+                </div>
+            </div>
+            <div class="side-menu-footer">
+                <a href="#contact" id="contact2">Contact & À propos</a>
+            </div>
+        </div>
+        <div class="logo-container">
+            <a href="ELORA.html">
+                <img src="https://user57011.na.imgto.link/public/20261116/2511dfd61d750d222e7cd095-lora-perfumerie-luxury-logo-1.avif" alt="Élora Logo">
+            </a>
+        </div>
+        <div class="search-container">
+            <input id="search_bar" type="text" placeholder="Rechercher un parfum, une marque...">
+            <button class="search-btn">🔍</button>
+        </div>
+        <div class="header-actions">
+            <a class="cart-icon" title="Panier">🛒 
+                <span class="badge">0</span>
+            </a>
+        </div>
+    </header>
+    <div id="cart-overlay" class="cart-overlay hidden">
+        <aside class="cart-drawer">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button id="close-cart-btn" type="button">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <p>Votre panier est vide.</p>
+            </div>
+            <div class="cart-footer">
+                <p>Total : <strong><span id="cart-total">0</span> €</strong></p>
+                <a class="checkout-btn">Commander</a>
+            </div>
+        </aside>
+    </div>
+    <main>
+        <section class="hero">
+            <video class="hero_video" autoplay muted loop playsinline>
+                <source src="Fire_and_ice_perfume_commercial_2b08924a.mp4" type="video/mp4">
+            </video>
+            <div class="hero-content">
+                <h1>L'Essence du Luxe & de l'Élégance</h1>
+                <p>Découvrez notre collection exclusive de fragrances raffinées pour sublimer chaque instant de votre saison.</p>
+                <a href="#catalog" class="cta-button">Découvrir la Collection</a>
+            </div>
+        </section>
+        <section id="catalog" class="catalog-section">
+            <h2 class="section-title">Nos Fragrances Phares</h2>
+            <p class="section-subtitle">Sélectionnez par genre et par saison</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge">Homme • Automne</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/f8/d2/4b/f8d24bc0acb7abda16394e8895d7b62c.jpg" alt="Parfum Homme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora BLUE DE CHANEL</h3>
+                        <p class="notes">Notes: Bois de cèdre, Poivre noir, Ambre</p>
+                        <span class="price">125,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Printemps</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/1200x/ed/65/1a/ed651a257983b185f98c89526c4f39cf.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora COCO CHANEL</h3>
+                        <p class="notes">Notes: Rose de Mai, Jasmin, Musc blanc</p>
+                        <span class="price">140,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Unisex • Été</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/1200x/ec/21/93/ec2193326f926109d721e1ff654a9d49.jpg" alt="Parfum Unisex">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Louis Vuitton Pacific Chill</h3>
+                        <p class="notes">Notes: Bergamote, Figue, Bois flotté</p>
+                        <span class="price">110,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/81/29/d4/8129d4b4e2d7df4a9b7e7ecdb3720b6d.jpg" alt="Parfum Hiver">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Jean Paul Gaultier La Belle Le Parfum</h3>
+                        <p class="notes">Notes: Cannelle, Vanille bourbon, Cuir</p>
+                        <span class="price">135,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Femme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/d7/93/87/d79387bfc2e42110f54f7594f7fb15bc.jpg" alt="Parfum Homme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Bella Vita</h3>
+                        <p class="notes">Notes: Sour Cherry, Blackcurrant, Italian Lemon, Tuberose, Jasmine, Vanilla Orchid, Praline, Tonka Bean, Amberwood, Musk</p>
+                        <span class="price">125,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme  • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/b5/f2/09/b5f2092cd475b22be237ec2e27bc5b75.jpg" alt="Parfum Femme">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Voltex Eau de Parfum</h3>
+                        <p class="notes">Notes: Spicy Accords, Red Pepper, Amber, Dark Woods, Leather, Patchouli, Vanilla</p>
+                        <span class="price">140,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Homme • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/de/05/af/de05af660b4a3d34512d429ac9f41cd9.jpg" alt="Parfum Unisex">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Boss Bottled Parfum</h3>
+                        <p class="notes">Notes: Mandarin Orange, Frankincense (Incense), Orris (Iris), Fig Tree Root, Cedarwood, Leather</p>
+                        <span class="price">110,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">Unisex • Hiver</div>
+                    <div class="product-img-container">
+                        <img src="https://i.pinimg.com/736x/73/60/1c/73601c4b60e0a457111881bfc52089c9.jpg" alt="Parfum Hiver">
+                    </div>
+                    <div class="product-info">
+                        <h3>Élora Bellavita White Oud</h3>
+                        <p class="notes">Notes: Artemisian Lemon, Orange, Freesia, Blackcurrant, Agarwood (Oud), Patchouli, Tobacco, Amber, Musk</p>
+                        <span class="price">135,00 €</span>
+                        <button class="buy-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about-section" id="contact">
+            <div class="about-container">
+                <h2>L'Art de la Parfumerie Élora</h2>
+                <p>Chaque flacon est le fruit d'un savoir-faire artisanal d'exception, alliant des essences rares et précieuses pour créer des signatures olfactives uniques et mémorables.</p>
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <span>✨</span>
+                        <h4>Ingrédients Rares</h4>
+                        <p>Sélectionnés avec soin à travers le monde.</p>
+                    </div>
+                    <div class="feature-box">
+                        <span>🌿</span>
+                        <h4>100% Artisanal</h4>
+                        <p>Création et macération dans nos ateliers.</p>
+                    </div>
+                    <div class="feature-box">
+                        <span>🛡️</span>
+                        <h4>Tenue Longue Durée</h4>
+                        <p>Concentration optimale en extrait de parfum.</p>
+                    </div>
+                </div>
+                <form id="contact-form">
+                    <input type="text" placeholder="Votre nom" required>
+                    <input type="email" placeholder="Votre email" required>
+                    <textarea placeholder="Votre message..." rows="4" required></textarea>
+                    <button type="submit">Envoyer le message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>ÉLORA PARFUMERIE</h3>
+                <p>Votre destination de luxe pour des fragrances d'exception.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <a href="#">Accueil</a>
+                <a href="#catalog">Collection</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contactez-nous</h4>
+                <p>📧 adam.khachane2008@gmail.com</p>
+                <p>📞 +212 712457554</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Élora Parfumerie —  Product By: Adam-Med Yassine-Youssef-Ali.</p>
+        </div>
+    </footer>
+    <button id="theme">🌙</button>
+    <div id="toast" class="toast hidden"></div>
+    <script src="ELORA.js"></script>
+</body>
+</html>
